@@ -30,3 +30,4 @@ general_programs/    (empty - mirrors placement_prediction)
 src/                  all pipeline scripts (M1 = explore, M2 = engineer/clean)
 static/, templates/, app.py, main.py   Flask app skeleton
 ```
+<img width="1898" height="852" alt="image" src="https://github.com/user-attachments/assets/d13cc2cd-4442-4ec9-90aa-0e0ae83e8791" />
